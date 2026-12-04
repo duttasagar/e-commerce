@@ -1,0 +1,19 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Validate storefront",
+			"type": "shell",
+			"command": "npm --prefix online-store-frontend run test:run && npm --prefix online-store-frontend run build",
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "Build login page",
+			"type": "shell",
+			"command": "npm --prefix .\\online-store-frontend run build",
+			"isBackground": false,
+			"group": "build"
+		}
+	]
+}

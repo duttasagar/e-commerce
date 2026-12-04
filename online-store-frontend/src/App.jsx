@@ -1,17 +1,7 @@
-
-import './App.css'
+import Routes from './Routes.jsx'
 
 function App() {
-
-  return (
-    <>
-
-    <h1>hiiiiii</h1>
-
-
-
-    </>
-  )
+  return <Routes />
 }
 
 export default App
